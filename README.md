@@ -5,6 +5,10 @@ distance. Video and audio travel directly between the two browsers — never
 through a server. A shared timebase lets both screens act at the same real-world
 moment, and hand and face gestures raise reactions on both sides at once.
 
+## Architecture
+
+<img src="assets/architecture.svg" alt="FestiBooth architecture: two browsers with on-device MediaPipe gestures and a shared clock, Next.js route handlers on Vercel for rooms, signalling, TURN credentials, push, album and sessions, Neon Postgres, object storage and Cloudflare TURN, and peer-to-peer WebRTC media between the browsers" width="100%"/>
+
 ## What's in v1
 
 - Peer-to-peer video and audio between exactly two people
